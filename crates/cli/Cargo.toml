@@ -1,0 +1,16 @@
+[package]
+name = "cli"
+description = "CLI application"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "cli"
+path = "src/main.rs"
+
+[dependencies]
+core.workspace = true
