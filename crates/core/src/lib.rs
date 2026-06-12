@@ -1,4 +1,4 @@
-/// Returns a greeting for the given name.
+/// 返回针对给定名字的问候语。
 pub fn greet(name: &str) -> String {
     format!("Hello, {name}!")
 }
