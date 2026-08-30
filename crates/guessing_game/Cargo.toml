@@ -1,0 +1,11 @@
+[package]
+name = "guessing_game"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+rand = "0.10.2"
